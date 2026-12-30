@@ -310,6 +310,7 @@ the `:v1` tags.
 | CI problem | Fix |
 |---|---|
 | `invalid tag "/selfapp-lite:…"` | The `DOCKERHUB_USERNAME` variable is missing from this repo. `gh variable list -R alexiglesias/docker-buildlab-selfapp` |
+| The Monday security scan stops running | GitHub disables scheduled workflows in public repos after 60 days without activity. Re-enable it in **Actions → Security scan → Enable workflow**, or run `gh workflow enable security.yml` |
 | CD job stays queued | The self-hosted runner is offline or lacks the `minikube` label |
 | CD fails with `conflict with "kubectl-patch"` | A Helm-managed object was changed by hand. See k8s-selfapp-minikube's troubleshooting |
 
